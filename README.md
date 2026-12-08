@@ -60,3 +60,33 @@ Electronics and Communication Engineering Student
 ---
 
 Note: This is an educational prototype and should not replace certified fire detection or safety systems.
+
+
+## Wokwi Simulation
+
+The project was tested using the Wokwi Arduino simulator.
+
+- Arduino UNO – Main controller
+- Slide Switch – Simulates the flame sensor output
+- LED – Visual fire indication
+- Buzzer – Audible fire alarm
+
+### Pin Connections
+
+| Component | Arduino Pin |
+|---|---|
+| Slide Switch | D6 |
+| Buzzer | D8 |
+| LED | D12 |
+
+### Simulation Results
+
+- HIGH signal: FIRE DETECTED – LED and buzzer ON.
+- LOW signal: NO FIRE – LED and buzzer OFF.
+
+### Future Improvements
+
+- Integrate a real flame sensor.
+- Add an LCD display for status messages.
+- Develop a mobile notification system.
+-
