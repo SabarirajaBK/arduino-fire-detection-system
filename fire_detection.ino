@@ -1,38 +1,29 @@
-/*
-  Project: Arduino Fire Detection and Emergency Alarm System
-  Board: Arduino UNO
-  Sensor: Flame Sensor (DO)
-  Outputs: Buzzer and LED
-*/
-
-const int flameSensor = 2;
+const int flameSensor = 6;
 const int buzzer = 8;
-const int led = 13;
+const int led = 12;
 
 void setup() {
   pinMode(flameSensor, INPUT);
   pinMode(buzzer, OUTPUT);
   pinMode(led, OUTPUT);
-
   Serial.begin(9600);
 }
 
 void loop() {
-  int flameStatus = digitalRead(flameSensor);
+  int status = digitalRead(flameSensor);
 
-  // Most flame sensor modules give LOW when flame is detected
-  if (flameStatus == LOW) {
-    digitalWrite(buzzer, HIGH);
+  Serial.println(status);
+
+  if (status == HIGH) {
     digitalWrite(led, HIGH);
-
-    Serial.println("WARNING! Flame Detected!");
+    digitalWrite(buzzer, HIGH);
+    Serial.println("FIRE DETECTED!");
   }
   else {
-    digitalWrite(buzzer, LOW);
     digitalWrite(led, LOW);
-
-    Serial.println("No Flame Detected");
+    digitalWrite(buzzer, LOW);
+    Serial.println("NO FIRE");
   }
 
-  delay(500);
+  delay(300);
 }
