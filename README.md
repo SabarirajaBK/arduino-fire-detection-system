@@ -90,3 +90,8 @@ The project was tested using the Wokwi Arduino simulator.
 - Add an LCD display for status messages.
 - Develop a mobile notification system.
 -
+
+
+## 🔗 Live Simulation
+
+[▶ Run Arduino Fire Detection Simulation](https://wokwi.com/projects/482808096005578753)
