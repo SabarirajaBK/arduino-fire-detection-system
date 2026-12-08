@@ -95,3 +95,8 @@ The project was tested using the Wokwi Arduino simulator.
 ## 🔗 Live Simulation
 
 [▶ Run Arduino Fire Detection Simulation](https://wokwi.com/projects/482808096005578753)
+
+
+## Circuit Diagram
+
+![Arduino Fire Detection Circuit Diagram](Screenshot%202026-12-08%20090659.png)
